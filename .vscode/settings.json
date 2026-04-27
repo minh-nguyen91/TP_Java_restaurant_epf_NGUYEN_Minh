@@ -1,0 +1,12 @@
+{
+    "java.configuration.updateBuildConfiguration": "interactive",
+    "files.trimTrailingWhitespace": true,
+    "java.test.config": [
+        {
+            "name": "java-25-config",
+            "vmargs": [
+                "-Dnet.bytebuddy.experimental=true"
+            ]
+        }
+    ]
+}
